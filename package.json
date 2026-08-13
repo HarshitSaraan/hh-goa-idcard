@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "copy-vid": "powershell -Command \"if (Test-Path 'background_vid.mp4') { Copy-Item 'background_vid.mp4' 'public/background_vid.mp4' -Force }\"",
+    "copy-vid": "node -e \"const fs=require('fs'); if(fs.existsSync('background_vid.mp4')){fs.copyFileSync('background_vid.mp4','public/background_vid.mp4')}\"",
     "dev": "npm run copy-vid && vite",
     "build": "npm run copy-vid && vite build",
     "preview": "vite preview"
