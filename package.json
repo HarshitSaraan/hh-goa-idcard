@@ -1,0 +1,24 @@
+{
+  "name": "hh-goa-2026-id-card-generator",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "copy-vid": "powershell -Command \"if (Test-Path 'background_vid.mp4') { Copy-Item 'background_vid.mp4' 'public/background_vid.mp4' -Force }\"",
+    "dev": "npm run copy-vid && vite",
+    "build": "npm run copy-vid && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "canvas-confetti": "^1.9.4",
+    "heic2any": "^0.0.4",
+    "lucide-react": "^0.475.0",
+    "qrcode": "^1.5.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.1.0"
+  }
+}
